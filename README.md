@@ -130,8 +130,6 @@ Here is the precise and detailed translation of the README.md file into Myanmar 
 
 ---
 
-[ဖိုင် အမည်]: README.md
-[ဖိုင် စတင်သည့်နေရာ]
 
 # MT5 Python CLI Trading Bot - အမြတ်ယူမှတ် (Take Profit) အများအပြား သတ်မှတ်နိုင်သော ကုန်သွယ်ရေးစနစ်
 
