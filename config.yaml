@@ -1,0 +1,24 @@
+# MT5 Configuration File (YAML Format - RECOMMENDED)
+# ============================================
+# Save this file as 'config.yaml' in the same directory as mt5_trader.py
+# 
+# IMPORTANT SECURITY NOTES:
+# - Never commit this file to Git (add to .gitignore)
+# - Set file permissions: chmod 600 config.yaml (Linux/Mac)
+# - Use a dedicated MT5 account for API trading
+# - Consider using a demo account for testing
+
+login: 12345678
+password: "your_mt5_password_here"
+server: "YourBroker-Server"
+
+# Optional: Specify MT5 terminal executable path
+# Windows: "C:/Program Files/MetaTrader 5/terminal64.exe"
+# Linux (Wine): "/home/user/.wine/drive_c/Program Files/MetaTrader 5/terminal64.exe"
+# Mac (CrossOver): "/Users/user/Applications/CrossOver/.../terminal64.exe"
+# terminal_path: "C:/Program Files/MetaTrader 5/terminal64.exe"
+
+# Default trading parameters
+defaults:
+  deviation: 20          # Price deviation in points
+  magic_number: 123456    # Magic number to identify your orders
